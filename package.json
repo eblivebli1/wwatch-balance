@@ -1,0 +1,16 @@
+{
+  "name": "wwatch-balance",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Poll a stub JSON-RPC endpoint and log address balance deltas",
+  "bin": {
+    "wwatch": "src/watch.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/watch.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "author": "eblivebli1",
+  "license": "MIT"
+}
